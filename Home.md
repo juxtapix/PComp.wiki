@@ -19,7 +19,7 @@ To learn this, you’ll watch people and build devices. You will spend a lot of 
 
 ---
 
-## Requirements & Class Expectations
+## Agreement & Class Expectations
 
 The assignments in this class consist of weekly lab assignments throughout the semester; readings, discussion, and class participation; and two project assignments in which you’ll build interactive devices.
 
