@@ -6,6 +6,8 @@ pedro.itp(at)nyu.edu
 NYU ITP, Fall 2023  
 TUE 3:20-5:50pm  
 
+[PComp Website](https://itp.nyu.edu/physcomp/itp/sections/pedro-oliveira-fall-2023/)
+
 ## Overview
 
 All computing is physical. We work with computational systems by taking action with our bodies, on devices. The construction of computing devices, and their use, consumes raw materials and energy as well. In short, the virtual always has physical consequences.
