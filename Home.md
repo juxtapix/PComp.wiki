@@ -6,7 +6,7 @@ pedro.itp(at)nyu.edu
 NYU ITP, Fall 2024  
 **TUE 3:20-5:50pm**  
 
-[PComp Website](https://itp.nyu.edu/physcomp/itp/sections/pedro-oliveira-fall-2023/)
+[PComp Website](https://itp.nyu.edu/physcomp/itp/sections/pedro-oliveira-fall-2024/)
 
 ## Overview
 
