@@ -54,4 +54,4 @@ https://clynemedia.com/PAMA/InclusiveLanguageInitiative/PAMA_InclusiveLanguageIn
 
 https://www.oshwa.org/a-resolution-to-redefine-spi-signal-names/
 
-https://tools.ietf.org/id/draft-knodel-terminology-00.html
+https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8366.pdf
