@@ -38,7 +38,7 @@ The most important thing you can do is arrive to each class on time and be prepa
 There are [lab assignments](https://itp.nyu.edu/physcomp/labs/) for most weeks of the semester. These are practical exercises that will help you to learn the technical material of the class. Each week you should review the topic notes or videos explaining that week’s materials, then do the labs, and write about your progress, your failures, and your questions. Class time most weeks will start with your questions and progress from the labs.
 
 **Project Assignments**  
-You’ll complete three project assignments in this class. The briefs for these are on the assignments page. The material in the labs will provide the techniques you need, and the class discussion will help you to come up with the ideas for each of these. Some of these will be group assignments. You’ll show your project assignments in class in weeks 5, 10, and 14. You will be expected to document your projects on your blog as well.
+You’ll complete two project assignments: a midterm and a final. The briefs for these are on the [assignments page](https://itp.nyu.edu/physcomp/syllabus/assignments/). The material in the labs will provide the techniques you need, and the class discussion will help you to come up with the ideas for the midterm and final. You’ll these assignments in class in weeks 7 and 14. You will be expected to document your projects on your blog as well.
 
 **Documentation**  
 Document your progress in the class online in a regular blog as you go. At a minimum, you should summarize any insights and questions you have from each week’s lab assignments, and document your production projects and technical research thoroughly. You can find guidelines for good documentation, and several examples, on the [Journals & Documentation page.](https://itp.nyu.edu/physcomp/journals-documentation/)
@@ -66,6 +66,9 @@ Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-polic
 This class meets every TUE from 3:20pm to 5:50pm.
 Please be punctual and respectful. Laptops must be closed while fellow classmates are presenting work - Supporting your classmates through feedback on their work is an important part of the class, and an important part of your participation grade. Please be respectful with each other.
 
+**Parts and Materials Used in Class**
+
+You’ll be building a lot of projects in this class, both electronic and mechanical devices. All of your projects will be rough drafts of the interaction you imagine. The electronic exercises will be demonstrated with Arduino microcontrollers and a variety of sensors and actuators. The details of what parts you need can be found on the [Parts and tools guide](https://itp.nyu.edu/physcomp/resources/parts-and-tools-guide/) page. The ITP shop and equipment room stock parts for you to “try before you buy.” They’re there for you to get to know a sensor or part to see if it will do what you need. Please don’t hoard parts from the shop, so that others can use them as well. Take only what you need for a particular project or lab.
 ---
 
 ## Terminology
