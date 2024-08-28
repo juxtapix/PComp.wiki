@@ -69,6 +69,7 @@ Please be punctual and respectful. Laptops must be closed while fellow classmate
 **Parts and Materials Used in Class**
 
 You’ll be building a lot of projects in this class, both electronic and mechanical devices. All of your projects will be rough drafts of the interaction you imagine. The electronic exercises will be demonstrated with Arduino microcontrollers and a variety of sensors and actuators. The details of what parts you need can be found on the [Parts and tools guide](https://itp.nyu.edu/physcomp/resources/parts-and-tools-guide/) page. The ITP shop and equipment room stock parts for you to “try before you buy.” They’re there for you to get to know a sensor or part to see if it will do what you need. Please don’t hoard parts from the shop, so that others can use them as well. Take only what you need for a particular project or lab.
+
 ---
 
 ## Terminology
@@ -100,5 +101,5 @@ Laptops will be an essential part of the course and may be used in class during 
 
 ## Privacy
 
-This is a safe space where everyone is welcome to participate, learn and share. Students are expected to respect each other's privacy, both online and in person. While taking this class students, instructors and guests agree to not record, capture, or take snapshots, unless previously agreed upon.
+This is a space where everyone is welcome to participate, learn and share. Students are expected to respect each other's privacy, both online and in person. While taking this class students, instructors and guests agree to not record, capture, or take snapshots, unless previously agreed upon.
 Recordings will be made for accommodation purposes only and will not be published online or shared otherwise.
