@@ -3,8 +3,8 @@
 Pedro Oliveira  
 pedro.itp(at)nyu.edu  
 [Office hours](https://itp.nyu.edu/help/office-hours/)  
-NYU ITP, Fall 2024  
-**TUE 3:20-5:50pm**  
+NYU ITP, Fall 2025  
+
 
 [PComp Website](https://itp.nyu.edu/physcomp/itp/sections/pedro-oliveira-fall-2024/)
 
