@@ -59,3 +59,5 @@ https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8366.pdf
 https://tools.ietf.org/id/draft-knodel-terminology-00.html
 
 https://www.iso.org/publication/PUB100492.html
+
+https://iec.ch/system/files/2024-07/guidance-on-the-use-on-inclusive-terminology---term-list---april-2024.pdf
