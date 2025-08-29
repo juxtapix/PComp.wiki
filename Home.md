@@ -6,7 +6,7 @@ pedro.itp(at)nyu.edu
 NYU ITP, Fall 2025  
 
 
-[PComp Website](https://itp.nyu.edu/physcomp/itp/sections/pedro-oliveira-fall-2024/)
+[PComp Website](https://itp.nyu.edu/physcomp/itp/sections/pedro-oliveira/)
 
 ## Overview
 
