@@ -63,7 +63,6 @@ Assigments should be posted online 24h before the class.
 Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-policies/pass-fail) which states that a "Pass" is equivalent to an "A" or a "B" while anything less would be considered a "Fail".
 
 **Conduct**  
-This class meets every TUE from 3:20pm to 5:50pm.
 Please be punctual and respectful. Laptops must be closed while fellow classmates are presenting work - Supporting your classmates through feedback on their work is an important part of the class, and an important part of your participation grade. Please be respectful with each other.
 
 **Parts and Materials Used in Class**
